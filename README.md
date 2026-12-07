@@ -15,4 +15,4 @@ First-year computer engineering student at the Faculty of Engineering, Al-Azhar 
 - **[image-processing-app](https://github.com/ahmed-ismail298/image-processing-app):** a full-stack Node.js and TypeScript app for uploading and resizing images.
 
 ## Connect with me
-- LinkedIn: [linkedin.com/in/ahmed-mohamed-ismail-30015827b](https://www.linkedin.com/in/ahmed-mohamed-ismail-30015827b)
+- LinkedIn: [linkedin.com/in/ahmedmohamedismail](https://www.linkedin.com/in/ahmedmohamedismail/)
