@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed 👋
 
-First-year computer engineering and CS student at the Faculty of Engineering, Al-Azhar University. I'm learning Java and C, and I started out in web development with HTML, CSS, and JavaScript.
+First-year computer engineering student at the Faculty of Engineering, Al-Azhar University. I'm learning Java and C, and I started out in web development with HTML, CSS, and JavaScript.
 
 ## What I'm working on now
 - **Java:** through university courses
